@@ -1,0 +1,11 @@
+/node_modules
+/vendor
+.git
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+/tests
+/phpunit.xml
+/artisan
